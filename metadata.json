@@ -1,0 +1,7 @@
+{
+  "name": "[p] Interior Layout AI",
+  "description": "AI-powered interior design assistant that analyzes photos, detects furniture, and generates matching 2D floor plan layouts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
